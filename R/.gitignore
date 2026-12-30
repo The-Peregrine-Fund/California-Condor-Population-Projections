@@ -1,0 +1,11 @@
+# data and local data preparation
+data/
+prepare-data.R
+# results
+outputs/
+figs/
+*.rdata
+*.RData
+*.rds
+.Rhistory
+.Rproj.user/

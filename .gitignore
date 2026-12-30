@@ -1,0 +1,42 @@
+# ---- Data and local data preparation (kept on the laptop only) ----
+data/
+prepare-data.R
+
+# ---- Model outputs, checks, PVA results and figures (any depth) ----
+outputs/
+figs/
+**/outputs/
+**/figs/
+
+# ---- Large result files wherever they end up ----
+*.rdata
+*.RData
+*.Rdata
+*.rda
+*.rds
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.svg
+*.gif
+*.xlsx
+*.xls
+*.csv
+*.zip
+*.tar.gz
+
+# ---- HPC job logs ----
+*.log
+*.out
+*.err
+slurm-*.out
+
+# ---- R / RStudio / OS clutter ----
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+Thumbs.db
